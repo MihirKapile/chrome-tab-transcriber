@@ -1,10 +1,10 @@
-# Chrome Tab Transcriber
+#Chrome Tab Transcriber
 
 A Chrome Extension that captures audio from browser tabs and provides **real-time transcription** with a user-friendly sidepanel interface.
 
 ---
 
-## Features
+##Features
 - Start/Stop audio transcription from active browser tab  
 - Real-time transcription display in a sidepanel  
 - Meeting/session timer  
@@ -13,7 +13,7 @@ A Chrome Extension that captures audio from browser tabs and provides **real-tim
 
 ---
 
-## Folder Structure
+##Folder Structure
 ```
 
 CHROME-TAB-TRANSCRIBER/
@@ -37,7 +37,7 @@ CHROME-TAB-TRANSCRIBER/
 
 ---
 
-## Prerequisites
+##Prerequisites
 - **Node.js** (>= 18.x recommended)  
 - **npm** (comes with Node.js)  
 - Google Chrome (latest version)  
@@ -103,4 +103,3 @@ This will start the transcription backend (default: [http://localhost:5000](http
 * `background.js` manages permissions and tab capture
 * `sidepanel.html/js/css` handle the user interface
 * `server.js` + `transcribe.js` manage audio processing & API calls
-* For production, you may want to deploy the backend to **Heroku**, **Render**, or **AWS Lambda**
