@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Audio Transcriber",
+  "version": "1.0",
+  "description": "Captures browser tab audio and transcribes in real-time",
+  "permissions": [
+    "tabCapture",
+    "storage",
+    "activeTab",
+    "sidePanel"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Click to open transcriber"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}
